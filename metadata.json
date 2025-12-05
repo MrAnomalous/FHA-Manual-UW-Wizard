@@ -1,0 +1,5 @@
+{
+  "name": "FHA Manual Underwriting Decision Engine",
+  "description": "A professional-grade manual underwriting assessment tool that processes borrower data against FHA Handbook 4000.1 guidelines to generate decision summaries.",
+  "requestFramePermissions": []
+}
